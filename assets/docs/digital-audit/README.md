@@ -24,4 +24,4 @@ Built and delivered as a Canva presentation.
 
 ## Tools
 
-Google PageSpeed Insights, Canva.
+Google PageSpeed Insights, Chrome Developer Tools, Canva.
