@@ -8,11 +8,11 @@
 
 ### 📊 Skills
 - Attribution, Geo Lift Testing, Brand Lift Studies, Marketing Mix Modeling (MMM), A/B Testing
-- Google Analytics (GA4), Google Tag Manager, Looker, Supermetrics
+- Google Analytics (GA4), Google Tag Manager, Looker, Tracer, Supermetrics
 - Microsoft Excel, SQL, Python (Pandas), BigQuery, Databricks, Postgres, Hex, Claude
 
 ### 👨‍💻 Current Role
-Associate Director, Data Analytics @ Modifly
+Associate Director, Data Analytics @ CourtAvenue
 - Dashboards & Data Visualization
 - Lift/Incrementality Test Design
 - Measurement Frameworks & Implementation
