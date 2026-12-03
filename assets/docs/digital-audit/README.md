@@ -1,23 +1,27 @@
 # Digital Audit: Weber Workshops
 
-A comprehensive digital audit for Weber Workshops, a specialty coffee equipment brand, covering SEO, paid media, organic social, and reporting opportunities — built around a simple frame: revenue = traffic × conversion rate × AOV, and every recommendation ties back to moving one of those three levers.
+A digital audit for Weber Workshops, a specialty coffee equipment brand, covering SEO, paid media, organic social, and reporting. Every recommendation ties back to one of three levers: traffic, conversion rate, or average order value.
 
 **[View the presentation →](https://drive.google.com/file/d/1y9370ONDfsTiytlqlUOZLBvyF66Z7wFD/view?usp=sharing)**
 
 ![Digital Audit Screenshot](digital-audit-screenshot.png)
 
-## What's in it
+## Key findings
 
-**Competitive benchmarking.** Domain authority, linking domains, and ranking keywords for Weber Workshops against category competitors (Fellow, La Marzocco, Mahlkönig, Niche Coffee) to size the gap and flag who's investing in content (most competitors run an active blog; Weber didn't at the time).
+**Competitors were investing in content and Weber wasn't.** I compared domain authority, linking domains, and ranking keywords against Fellow, La Marzocco, Mahlkönig, and Niche Coffee. Most of them ran an active blog. Weber didn't at the time.
 
-**Technical & on-page SEO.** Title tag rewrites to include target keywords within the ~65-character limit before truncation, header tag gaps, and a homepage image audit that found 9 of 19 images missing alt text. Confirmed sitemap and robots.txt were in place but not yet submitted to Google Search Console, and recommended adding an HTML sitemap in the footer (a tactic a competitor already used).
+**Several on-page SEO basics were missing.** I rewrote title tags to fit target keywords within the roughly 65-character limit before Google cuts them off, and flagged gaps in header tags. Nine of the 19 homepage images had no alt text. The sitemap and robots.txt existed but hadn't been submitted to Google Search Console. I also recommended adding an HTML sitemap to the footer, which one competitor was already doing.
 
-**Site speed.** Mobile PageSpeed score of 41 versus desktop's 77 — notable given roughly half of visits abandon a mobile site that takes longer than 3 seconds to load.
+**The mobile site was slow.** Mobile PageSpeed scored 41, compared with 77 on desktop. That gap matters because about half of mobile visitors leave a site that takes more than 3 seconds to load.
 
-**Content depth.** Word-count comparison across the homepage and key product comparison pages (e.g., EG-1 vs. Ode, BIRD vs. Aiden) showing Weber running noticeably thinner than competitor equivalents, with product FAQs flagged as an SEO-friendly way to close the gap.
+**Key pages were thinner than competitors'.** The homepage and product comparison pages (for example, EG-1 vs. Ode and BIRD vs. Aiden) had noticeably less copy than competitor equivalents. I suggested product FAQs as an SEO-friendly way to close the gap.
 
-**Paid, organic social, and reporting.** Additional sections cover paid ad opportunities, organic social opportunities, and a custom reporting recommendation, rounding out the audit beyond organic search.
+**Beyond search.** The audit also covers paid ad opportunities, organic social, and a custom reporting setup.
 
-## Format
+## How it's built
 
 Built and delivered as a Canva presentation.
+
+## Tools
+
+Google PageSpeed Insights, Canva.
