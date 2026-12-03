@@ -22,6 +22,7 @@ The product is a device that helps people break phone habits by locking distract
 - H2 2026 seasonality repeats July to December 2025, the only full year of data, including the BFCM and holiday peaks.
 - Amazon seasonality is the biggest open question. The channel launched in March 2026, so it has no BFCM or holiday history of its own.
 - Marginal ROAS on new spend is modeled as linear on purpose and should be read as an upper bound. Real returns are almost certainly lower given rising CAC on Meta and Google.
+
 ## How it's built
  
 Blue cells are inputs, black cells are calculations, and green cells link to other tabs. Change anything on the Assumptions tab and the rest of the workbook updates.
