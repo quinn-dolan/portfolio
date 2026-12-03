@@ -1,6 +1,6 @@
 # Email List Combiner & Deduplicator
 
-A Python script that takes a batch of Excel files with inconsistent column naming — the kind of mess you get combining lead lists from different tools or teams — and outputs a single clean, deduplicated CSV of email addresses.
+A Python script that combines Excel files with different column names into one clean, deduplicated CSV of email addresses. I built it for the common case of merging lead lists exported from different tools or teams.
 
 **[Open in Colab →](https://colab.research.google.com/github/quinn-dolan/portfolio/blob/main/assets/docs/combine_large_email_lists.ipynb)**
 
@@ -8,14 +8,17 @@ A Python script that takes a batch of Excel files with inconsistent column namin
 
 ## What it does
 
-Given a list of Excel files, the script first previews just the header row of each one (`nrows=0`) so it can confirm which email column name each file uses — `email`, `email_address`, or others — without loading any actual data into memory. That matters once files get large; reading full sheets just to check column names wastes time and memory.
-
-It then loads only the identified email column per file, standardizes the column name across files, drops blanks and in-file duplicates, and concatenates everything into one DataFrame. A final dedupe pass catches emails that show up in more than one source file before writing the result to a single CSV.
+1. **Finds the email column in each file.** The script reads only the header row (`nrows=0`) to see what each file calls its email column, such as `email` or `email_address`. No data gets loaded at this step, which saves time and memory on large files.
+2. **Loads only that column.** It pulls the email column from each file, gives it a standard name, and drops blanks and duplicates within the file.
+3. **Combines and dedupes.** It stacks everything into one DataFrame, runs a final dedupe to catch emails that appear in more than one file, and writes a single CSV.
 
 ## Why it's built this way
 
-Two things make this more than a one-off `pandas.concat()`: it never loads a full sheet into memory when it only needs one column, and it tolerates files that don't share identical schemas — a common real-world snag when lists come from different export tools. Both are easy to overlook until a file is too large or a merge silently drops rows because a column name didn't match.
+A plain `pandas.concat()` works fine on small, matching files. This script is meant for the messier version of the job:
 
-## Stack
+- It never loads a full sheet when it only needs one column, so large files don't slow it down or run out of memory.
+- It handles files with different schemas. When column names don't match, a basic merge can quietly drop rows, and you often won't notice until later.
+
+## Tools
 
 Python, pandas.
